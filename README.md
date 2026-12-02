@@ -1,6 +1,6 @@
 # SetFlow
 
-I DJ Bollywood sets, and planning the order of tracks by hand meant juggling tempo, key, and energy across dozens of songs. SetFlow is a browser app I built to do that: import local audio, a CSV, or my Rekordbox library, generate an energy-aware sequence, inspect each transition, and save or export the set.
+I DJ sets, and planning the order of tracks by hand meant juggling tempo, key, and energy across dozens of songs. SetFlow is a browser app I built to do that: import local audio, a CSV, or my Rekordbox library, generate an energy-aware sequence, inspect each transition, and save or export the set.
 
 **Live demo: https://gosainansh8.github.io/setflow/** (runs entirely in your browser; nothing is uploaded)
 
